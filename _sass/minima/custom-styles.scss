@@ -41,7 +41,6 @@ a:hover {
 }
 
 h1.page-heading {
-  border-bottom: 2px solid #ffbe36;
   white-space: nowrap;
   width: -moz-min-content;
   width: -webkit-min-content;
@@ -111,7 +110,7 @@ footer.site-footer {
 }
 
 @media screen and (min-width: 500px) {
-    div.bookcover {
+    div.image-centered {
         margin-left: auto;
         margin-right: auto;
         width: 50%;
@@ -119,11 +118,20 @@ footer.site-footer {
     }
 }
 
-div.bookcover {
+div.image-centered {
     white-space: nowrap;
 }
-div.bookcover img {
+div.image-centered img {
 // #box-shadow: 5px 10px 30px rgba(0, 0, 0, 0.3);
     box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.3);
     border-radius: 5px;
+}
+
+div.flex-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+div.flex-grid-container > div.flex-grid-item {
+    padding: 0.5rem;   
 }
