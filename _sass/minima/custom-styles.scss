@@ -50,6 +50,19 @@ h1.page-heading {
   width: 100%;
 }
 
+h1.page-heading-main {
+  white-space: wrap;
+  width: -moz-min-content;
+  width: -webkit-min-content;
+  padding-left: 0px;
+  padding-right: 10px;
+  color: #ff4d40;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;      
+  text-align: center;
+}
+
 hr {
     height: 2px;
     width: 100%;
